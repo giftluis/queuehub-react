@@ -1,0 +1,203 @@
+.ada-drawer {
+    background: transparent;
+    height: 100%;
+    overflow-y: auto;
+    padding: 0;
+    color: #e6eef7;
+}
+
+.ada-drawer-header {
+    padding: 0 0 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 1rem;
+}
+
+.ada-drawer-title {
+    font-weight: 600;
+    color: #fff;
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.ada-drawer-subtitle {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 0.25rem;
+}
+
+.ada-section-header {
+    padding: 0.75rem 0 0.5rem 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.6);
+    letter-spacing: 0.5px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 0.5rem;
+}
+
+.ada-section-header:first-child {
+    border-top: none;
+    margin-top: 0;
+}
+
+.ada-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ada-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0.75rem 0;
+    border: none;
+    background: transparent;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.8);
+    transition: all 0.2s ease;
+    position: relative;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.ada-item:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+
+.ada-item.is-active {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    color: #fff;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(67, 97, 238, 0.3);
+}
+
+.ada-item-icon {
+    width: 1.5rem;
+    margin-right: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ada-item span:not(.ada-item-badge) {
+    flex: 1;
+    text-align: left;
+}
+
+.ada-item-badge {
+    font-size: 0.65rem;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+    background: rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.9);
+    margin-left: 0.5rem;
+    font-weight: 500;
+}
+
+.ada-badge-live {
+    background: rgba(76, 201, 240, 0.2);
+    color: #4cc9f0;
+}
+
+.ada-chevron {
+    transition: transform 0.3s ease;
+    margin-left: auto;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.ada-collapsible[aria-expanded="true"] .ada-chevron {
+    transform: rotate(90deg);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.ada-sublist {
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 0.5rem 0.5rem;
+    background: transparent;
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    padding-left: 0.5rem;
+}
+
+.ada-sublist.collapse {
+    display: none;
+}
+
+.ada-sublist.collapse.show {
+    display: block;
+}
+
+.ada-sublist li a {
+    display: flex;
+    align-items: center;
+    padding: 0.6rem 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    margin: 0.1rem 0;
+    position: relative;
+}
+
+.ada-sublist li a:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    transform: translateX(2px);
+}
+
+.ada-sublist li a:before {
+    content: '';
+    position: absolute;
+    left: -0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+.ada-sublist li a:hover:before {
+    background: var(--color-primary);
+    transform: translateY(-50%) scale(1.2);
+}
+
+.ada-sublist li a.active {
+    background: rgba(67, 97, 238, 0.15);
+    color: #fff;
+    border-left: 2px solid var(--color-primary);
+}
+
+.ada-sublist li a.active:before {
+    background: var(--color-primary);
+    transform: translateY(-50%) scale(1.5);
+}
+
+.ada-subheader {
+    padding: 0.5rem 0.75rem 0.25rem 0.75rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.5px;
+    margin-top: 0.5rem;
+}
+
+.ada-menu-group {
+    margin-bottom: 0.25rem;
+}
+
+/* Bootstrap Icons helper */
+.bi {
+    display: inline-block;
+    vertical-align: -.125em;
+    fill: currentColor;
+}
+
+.me-2 {
+    margin-right: 0.5rem;
+}
